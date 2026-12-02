@@ -1,0 +1,10 @@
+{
+  "name": "npm",
+  "version": "11.21.1",
+  "private": true,
+  "description": "Proxy package that exposes the Node distribution npm/npx CLIs without pulling npm's vulnerable bundled dependency tree into this repo's audit surface.",
+  "bin": {
+    "npm": "bin/npm.js",
+    "npx": "bin/npx.js"
+  }
+}
